@@ -3,8 +3,8 @@
 Welcome to my GitHub profile! 
 
 ## Skills
-- **Languages**: Java, Python, RUST
-- **Frontend Frameworks**: React, Node.js, Django
+- **Languages**: Java, JavaScript, Python, RUST
+- **Frameworks**: React, Node.js, Django
 - **Tools**: Git, Docker, LazyVim
 
 ## Operating System using right now
