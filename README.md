@@ -1,4 +1,16 @@
-## Hi there 👋
+## Hello, I'm Ryunosuke Kobayashi
+
+Welcome to my GitHub profile! 
+
+## Skills
+- **Languages**: Java, Python, RUST
+- **Frontend Frameworks**: React, Node.js, Django
+- **Tools**: Git, Docker, LazyVim
+
+## Operating System using right now
+- **NixOS**
+- **CachyOS**
+- **Ubuntu**
 
 <!--
 **krluke/krluke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
