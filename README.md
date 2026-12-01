@@ -7,10 +7,7 @@ Welcome to my GitHub profile!
 - **Frameworks**: React, Node.js, Django
 - **Tools**: Git, Docker, LazyVim
 
-## Operating System using right now
-- **NixOS**
-- **CachyOS**
-- **Ubuntu**
+I use NixOS btw...
 
 <!--
 **krluke/krluke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
