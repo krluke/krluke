@@ -7,6 +7,14 @@ Welcome to my GitHub profile!
 - **Frameworks**: React, Node.js, Django
 - **Tools**: Git, Docker, LazyVim
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-skill-cloud.luke-kobayashi.workers.dev/api?mode=auto&username=krluke&theme=coral-navy&scheme=dark&shape=rectangle&width=840&height=420&font=condensed&seed=42">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-skill-cloud.luke-kobayashi.workers.dev/api?mode=auto&username=krluke&theme=coral-navy&scheme=light&shape=rectangle&width=840&height=420&font=condensed&seed=42">
+  <img alt="GitHub Skill Cloud" src="https://github-skill-cloud.luke-kobayashi.workers.dev/api?mode=auto&username=krluke&theme=coral-navy&scheme=light&shape=rectangle&width=840&height=420&font=condensed&seed=42" width="100%">
+</picture>
+
+![GitHub Skill Cloud](https://github-skill-cloud.luke-kobayashi.workers.dev/api?mode=auto&username=krluke&theme=coral-navy&scheme=light&shape=rectangle&width=840&height=420&font=condensed&seed=42)
+
 I use NixOS btw...
 
 <!--
